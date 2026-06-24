@@ -1,0 +1,5 @@
+# Force LF on config/scripts so they work in WSL/Linux even when cloned on Windows.
+*.conf  text eol=lf
+*.sh    text eol=lf
+*.lua   text eol=lf
+tmux.conf text eol=lf
